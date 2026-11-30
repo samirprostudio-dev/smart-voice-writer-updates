@@ -1,1 +1,10 @@
-{"apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk", "changelog": ["New voice commands: say 'duplicate next word' (or 'পরের শব্দ ডুপ্লিকেট করো') while dictating and the app writes the word after the cursor again, right before it — also next character, sentence, line and paragraph. Handy after moving the cursor into the middle of a message. Nothing else changed — it never sends a message."], "forceUpdate": false, "size": "755K", "versionCode": 205, "versionName": "21.4"}
+{
+  "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
+  "changelog": [
+    "New voice commands: say 'capitalize next word' (or 'পরের শব্দ বড় হাতের করো') while dictating and the app capitalises the word right after the cursor — also 'lowercase next word' and 'uppercase next word'. No need to name the word. Handy after moving the cursor into the middle of a message. Nothing else changed — it never sends a message."
+  ],
+  "forceUpdate": false,
+  "size": "755K",
+  "versionCode": 206,
+  "versionName": "21.5"
+}
