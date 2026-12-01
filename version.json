@@ -1,10 +1,1 @@
-{
-  "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
-  "changelog": [
-    "New voice command: say 'copy Kamal' (or 'কামাল কপি করো') and the app copies that word to the clipboard — the one-step version of 'select Kamal' then 'copy'. Handy for copying a name, code or number out of a long message without touching the screen. The text itself does not change, and it never sends a message."
-  ],
-  "forceUpdate": false,
-  "size": "758K",
-  "versionCode": 214,
-  "versionName": "22.3"
-}
+{"apkUrl":"https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk","changelog":["New voice command: say 'cut Kamal' (or 'কামাল কেটে নাও') and the app cuts that word to the clipboard — the one-step version of 'select Kamal' then 'cut'. Handy for moving a name, code or number out of a long message to paste somewhere else, without touching the screen. The word leaves the text and is ready to paste, and it never sends a message."],"forceUpdate":false,"size":"758K","versionCode":215,"versionName":"22.4"}
