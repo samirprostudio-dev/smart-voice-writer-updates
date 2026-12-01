@@ -1,1 +1,10 @@
-{"apkUrl":"https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk","changelog":["New voice commands: say 'capitalize next line' (or 'পরের লাইন বড় হাতের করো') and the app capitalises the first letter of the line after the cursor — also 'lowercase next line' and 'uppercase next line' for the whole line. No need to name any word. Handy for a list item or address line that started lowercase. Nothing else changed — it never sends a message."],"forceUpdate":false,"size":"755K","versionCode":210,"versionName":"21.9"}
+{
+  "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
+  "changelog": [
+    "New voice commands: say 'capitalize last line' (or 'শেষ লাইন বড় হাতের করো') and the app capitalises the first letter of the line you just dictated — also 'lowercase last line' and 'uppercase last line' for the whole line. No need to name any word. Handy when the list item or address line you just spoke started lowercase. Nothing else changed — it never sends a message."
+  ],
+  "forceUpdate": false,
+  "size": "758K",
+  "versionCode": 211,
+  "versionName": "22.0"
+}
