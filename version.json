@@ -1,10 +1,10 @@
 {
   "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
   "changelog": [
-    "New voice commands: say 'capitalize next sentence' (or 'পরের বাক্য বড় হাতের করো') and the app capitalises the first letter of the sentence after your cursor — also 'lowercase next sentence' and 'uppercase next sentence' for the whole sentence. No need to name any word. Handy after moving the cursor back to fix a sentence that started lowercase. Nothing else changed — it never sends a message."
+    "New voice commands: say 'capitalize last sentence' (or 'শেষ বাক্য বড় হাতের করো') and the app capitalises the first letter of the sentence you just dictated — also 'lowercase last sentence' and 'uppercase last sentence' for the whole sentence. No need to name any word. Handy when the sentence you just spoke started lowercase. Nothing else changed — it never sends a message."
   ],
   "forceUpdate": false,
   "size": "755K",
-  "versionCode": 208,
-  "versionName": "21.7"
+  "versionCode": 209,
+  "versionName": "21.8"
 }
