@@ -1,10 +1,10 @@
 {
   "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
   "changelog": [
-    "New voice command: say 'longest sentence' (Bengali 'সবচেয়ে লম্বা বাক্য') and the app tells you how many words the longest sentence in the text before the cursor has and which sentence it is — so you can find by voice the one run-on sentence that an average can hide (short sentences are easier to follow when read aloud) without stopping to scan the whole message. Nothing is edited and the cursor never moves, so you can keep dictating right where you were."
+    "New voice command: say 'longest word' (Bengali 'সবচেয়ে লম্বা শব্দ') and the app tells you the longest word in the text before the cursor, how many letters it has and which word it is — so you can spot by voice the classic dictation error where two spoken words merge into one long token, without stopping to re-read the whole message. Nothing is edited and the cursor never moves, so you can keep dictating right where you were."
   ],
   "forceUpdate": false,
   "size": "771K",
-  "versionCode": 230,
-  "versionName": "23.9"
+  "versionCode": 231,
+  "versionName": "24.0"
 }
