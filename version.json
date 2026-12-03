@@ -1,1 +1,10 @@
-{"apkUrl":"https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk","changelog":["New voice command: say 'reading time' (or 'how long to read', Bengali 'পড়তে কতক্ষণ লাগবে') and the app tells you about how long the text before the cursor takes to read aloud — seconds for short messages, minutes for longer ones, at the same 130-words-a-minute rate as the on-screen estimate — so you can check a dictated script's length by voice without stopping to look. Nothing is edited and the cursor never moves, so you can keep dictating right where you were."],"forceUpdate":false,"size":"767K","versionCode":228,"versionName":"23.7"}
+{
+  "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
+  "changelog": [
+    "New voice command: say 'average sentence length' (or 'words per sentence', Bengali 'প্রতি বাক্যে কয়টা শব্দ') and the app tells you the average number of words per sentence in the text before the cursor, to one decimal place with the sentence count — so you can check by voice whether a dictated script's sentences run long (short sentences are easier to follow when read aloud) without stopping to divide by eye. Nothing is edited and the cursor never moves, so you can keep dictating right where you were."
+  ],
+  "forceUpdate": false,
+  "size": "767K",
+  "versionCode": 229,
+  "versionName": "23.8"
+}
