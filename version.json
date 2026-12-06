@@ -1,10 +1,10 @@
 {
   "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
   "changelog": [
-    "New voice command: say 'title case next line' (Bengali 'পরের লাইন টাইটেল কেস করো') to capitalise the first letter of every word in the line after the cursor — perfect for a heading or title line ahead of the cursor, no selecting first. See Help & Support > Voice commands for the full list (202 commands)."
+    "Two fixes from your report: (1) the keyboard mic no longer slides off the right edge while dictating; (2) Live Translate now holds your words, fixes them with AI and translates them, and types only the finished English — no more Bengali landing in the chat first."
   ],
   "forceUpdate": false,
-  "size": "791K",
-  "versionCode": 269,
-  "versionName": "27.8"
+  "size": "795K",
+  "versionCode": 270,
+  "versionName": "27.9"
 }
