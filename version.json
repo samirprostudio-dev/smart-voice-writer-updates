@@ -1,1 +1,10 @@
-{"apkUrl":"https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk","changelog":["New voice command: say 'title case last line' (Bengali 'শেষ লাইন টাইটেল কেস করো') to capitalise the first letter of every word in the line you just dictated — perfect for headings and video titles, no selecting first. See Help & Support > Voice commands for the full list (198 commands)."],"forceUpdate":false,"size":"791K","versionCode":265,"versionName":"27.4"}
+{
+  "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
+  "changelog": [
+    "New voice command: say 'title case last sentence' (Bengali 'শেষ বাক্য টাইটেল কেস করো') to capitalise the first letter of every word in the sentence you just dictated — perfect for headings and video titles on the same line, no selecting first. See Help & Support > Voice commands for the full list (199 commands)."
+  ],
+  "forceUpdate": false,
+  "size": "791K",
+  "versionCode": 266,
+  "versionName": "27.5"
+}
