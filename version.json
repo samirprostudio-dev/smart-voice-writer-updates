@@ -1,10 +1,10 @@
 {
   "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
   "changelog": [
-    "Two fixes from your report: (1) the keyboard mic no longer slides off the right edge while dictating; (2) Live Translate now holds your words, fixes them with AI and translates them, and types only the finished English — no more Bengali landing in the chat first."
+    "New voice command: \"title case next paragraph\" (or \"পরের অনুচ্ছেদ টাইটেল কেস করো\") — capitalises the first letter of every word in the paragraph after the cursor. This completes the title-case trio for text after the cursor (sentence, line, paragraph)."
   ],
   "forceUpdate": false,
   "size": "795K",
-  "versionCode": 270,
-  "versionName": "27.9"
+  "versionCode": 271,
+  "versionName": "28.0"
 }
