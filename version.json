@@ -1,10 +1,10 @@
 {
   "apkUrl": "https://samirprostudio-dev.github.io/smart-voice-writer-updates/SmartVoiceWriter.apk",
   "changelog": [
-    "New voice command: \"title case next paragraph\" (or \"পরের অনুচ্ছেদ টাইটেল কেস করো\") — capitalises the first letter of every word in the paragraph after the cursor. This completes the title-case trio for text after the cursor (sentence, line, paragraph)."
+    "New voice command: \"sentence case selection\" (or \"সিলেকশন সেন্টেন্স কেস করো\") — re-cases the selected text to sentence case (first letter capital, the rest lowercase). This completes the selection case family: the fifth standard case style, after capitalize, lowercase, uppercase and title case."
   ],
   "forceUpdate": false,
   "size": "795K",
-  "versionCode": 271,
-  "versionName": "28.0"
+  "versionCode": 272,
+  "versionName": "28.1"
 }
